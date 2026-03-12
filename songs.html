@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Songs For You ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+font-family:Comic Sans MS;
+text-align:center;
+padding:20px;
+background:linear-gradient(#ffd6f0,#ffe6f7);
+}
+
+.song{
+background:white;
+margin:20px auto;
+width:90%;
+max-width:320px;
+padding:20px;
+border-radius:20px;
+}
+
+button{
+margin-top:10px;
+padding:8px 15px;
+border:none;
+border-radius:20px;
+background:#ff4d6d;
+color:white;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Songs For You 🎵</h1>
+
+<div class="song">
+Dooron Dooron
+<br>
+<button onclick="playSong('s1')">Play</button>
+<audio id="s1" src="dooron.mp3"></audio>
+</div>
+
+<div class="song">
+Darkhaast
+<br>
+<button onclick="playSong('s2')">Play</button>
+<audio id="s2" src="darkhaast.mp3"></audio>
+</div>
+
+<div class="song">
+I Love You
+<br>
+<button onclick="playSong('s3')">Play</button>
+<audio id="s3" src="iloveyou.mp3"></audio>
+</div>
+
+<script>
+
+function playSong(id){
+document.getElementById(id).play();
+}
+
+</script>
+
+</body>
+</html>
+
